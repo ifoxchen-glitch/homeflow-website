@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HomeFlow 智能家居隐私政策，说明本地设置、语音识别和 IoT 连接中的数据处理方式。">
+  <meta name="theme-color" content="#100f0d">
+  <title>隐私政策 · HomeFlow</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header><div class="wrap topbar">
+    <a class="brand" href="/">Home<span>Flow</span> 智能家居</a>
+    <nav aria-label="主导航"><a href="/privacy.html" aria-current="page">隐私政策</a><a href="/support.html">技术支持</a></nav>
+  </div></header>
+  <main class="wrap">
+    <p class="eyebrow">HOMEFLOW · PRIVACY</p>
+    <h1>隐私政策</h1>
+    <p class="lead">本政策说明 HomeFlow 智能家居 iOS App 如何处理你的信息。HomeFlow 不要求创建 HomeFlow 账号；你可以使用本地仿真模式，也可以连接你选择或配置的 IoT 平台。</p>
+    <p class="meta">生效日期：2026 年 12 月 12 日 · 最近更新：2026 年 12 月 12 日</p>
+    <article class="panel">
+      <h2>1. 我们处理哪些信息</h2>
+      <p><strong>本机设置和缓存。</strong>App 会在设备的应用存储中保存平台连接配置（例如服务器地址、项目标识、登录令牌或 MQTT 凭据）、主题设置、收藏项、提醒偏好和用于离线查看的设备快照。登录令牌和连接配置用于维持你选择的平台连接。HomeFlow 不会把这些本机设置自动发送给广告或行为分析服务。</p>
+      <p><strong>设备与家庭数据。</strong>当你连接 REST+WebSocket 或 MQTT 平台时，设备状态、房间、场景、自动化、传感器读数和控制指令会在 App 与当前配置的 IoT 服务端之间传输。App 可能预填一个局域网连接地址；你可以在“我”页的“平台设置”中查看或更改。该服务端由你、你的组织或地址对应的运营方管理，其数据处理和保存方式由该服务端决定。</p>
+      <p><strong>本地仿真模式。</strong>Mock 模式使用 App 内置样例数据进行模拟。此模式下的设备状态和操作用于界面演示，不会控制真实设备，也无需把这些仿真内容发送到 IoT 服务端。</p>
+      <p><strong>语音输入。</strong>只有在你主动使用语音输入并授予麦克风和语音识别权限后，App 才会录入用于识别的语音。iOS 语音识别在设备支持时会请求本机识别；若设备不支持，Apple 的语音识别服务可能会处理音频。识别出的文字会显示在 App 中；当你选择发送时，文字会发往当前配置的 IoT 平台。Apple 对其语音服务的数据处理受 Apple 自己的政策约束。</p>
+      <p><strong>可选的媒体或设备服务。</strong>如果你在 App 中配置可选的媒体服务器或其他 IoT 服务，App 会按照你发起的操作向相应服务发送请求。该服务可能记录连接日志、设备信息或请求内容，并由其运营方负责管理。</p>
+
+      <h2>2. 我们如何使用这些信息</h2>
+      <p>HomeFlow 使用上述信息来保存你的偏好、显示设备状态、发送你请求的控制指令、运行本地仿真、提供语音输入，以及维持你选择的平台连接。HomeFlow 当前不集成广告 SDK 或第三方行为分析 SDK。</p>
+
+      <h2>3. 信息共享与第三方服务</h2>
+      <p>HomeFlow 不经营统一的智能家居云账号系统。你使用 REST+WebSocket、MQTT、媒体服务或其他外部平台时，相关数据会发送到你配置或正在使用的服务。请查看该服务运营方的隐私政策。语音输入可能使用 Apple 提供的系统语音识别能力。</p>
+      <p>网络请求会向相应服务暴露正常连接所需的信息，例如网络地址、请求时间和请求内容。若你配置的服务器由开发者或你的组织运营，该服务器的运营方也会收到并按其服务政策处理相关请求。</p>
+
+      <h2>4. 保存期限与删除方式</h2>
+      <p>本机保存的偏好、连接配置、令牌和离线快照会保留在设备应用存储中，直到你在 App 中更改或清除相关配置，或卸载 App。发送到 IoT 或媒体服务器的数据由对应的服务运营方保存；如需查询或删除这些服务器端数据，请联系该服务的管理员。HomeFlow 不会通过广告或分析服务建立用户画像。</p>
+
+      <h2>5. 权限与安全</h2>
+      <p>App 可能在你使用相应功能时申请本地网络、麦克风、语音识别或通知权限。你可以在 iOS“设置”中管理权限。连接远程服务时，建议使用 HTTPS、WSS 或具备相应传输保护的服务，并仅连接你信任的服务器。局域网、HTTP、WebSocket 或 MQTT 的安全性取决于你的网络和服务器配置。</p>
+
+      <h2>6. 儿童隐私</h2>
+      <p>HomeFlow 面向一般家庭设备管理场景，不以儿童为目标用户。家长或监护人如认为儿童向所连接的平台提供了信息，请联系该平台管理员并告知我们。</p>
+
+      <h2>7. 政策更新</h2>
+      <p>我们可能根据 App 功能或适用要求更新本政策。更新版本会发布在本页面，并标注最近更新时间。</p>
+
+      <h2>8. 联系我们</h2>
+      <p>如对本政策或 HomeFlow 的数据处理方式有疑问，请联系：</p>
+      <p><a class="contact" href="mailto:ifoxchen@139.com">ifoxchen@139.com</a></p>
+      <p class="meta">开发者账户：Shanghai Shenling Elecrtical Engineering Co.,Ltd.</p>
+
+      <section class="lang" lang="en">
+        <p class="eyebrow">ENGLISH SUMMARY</p>
+        <h2>Privacy Policy</h2>
+        <p>HomeFlow Smart Home does not require a HomeFlow account. You can use local Mock mode or connect a smart-home platform that you choose or configure.</p>
+        <h3>Information processed</h3>
+        <ul>
+          <li>App settings and offline snapshots, including platform addresses, project identifiers, authentication tokens or MQTT credentials, theme preferences, favorites, and alert settings, are stored in the app's local storage.</li>
+          <li>When you connect REST+WebSocket or MQTT, device states, rooms, scenes, automations, sensor readings, and commands are exchanged with the configured IoT server. The app may include a prefilled local-network endpoint; you can review or change it under Me → Platform Settings. The server operator controls server-side processing and retention.</li>
+          <li>Mock mode uses sample data locally and does not control physical devices.</li>
+          <li>Voice input is captured only after you start it and grant microphone and speech-recognition permissions. iOS requests on-device recognition when supported; otherwise Apple's speech service may process audio. Transcribed text is sent to your configured IoT platform only when you choose to send it.</li>
+          <li>Optional media or other connected services receive requests needed for the features you use and may keep their own service logs.</li>
+        </ul>
+        <h3>Use, sharing, and retention</h3>
+        <p>HomeFlow uses this information to save preferences, display device status, send your requested commands, provide local simulation, and maintain connections. The app currently does not include advertising or third-party behavioral analytics SDKs. Data sent to an IoT or media service is controlled by that service's operator. Local settings and cached snapshots remain in app storage until changed, cleared, or the app is removed.</p>
+        <h3>Permissions and contact</h3>
+        <p>The app may request local-network, microphone, speech-recognition, or notification permissions when you use related features. For questions or privacy requests, contact <a href="mailto:ifoxchen@139.com">ifoxchen@139.com</a>.</p>
+        <p class="meta">Effective and last updated: December 12, 2026.</p>
+      </section>
+    </article>
+  </main>
+  <footer><div class="wrap foot"><span>HomeFlow 智能家居</span><span><a href="/">首页</a> · <a href="/support.html">技术支持</a></span></div></footer>
+</body>
+</html>

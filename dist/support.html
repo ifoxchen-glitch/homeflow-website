@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HomeFlow 智能家居技术支持与联系信息。">
+  <meta name="theme-color" content="#100f0d">
+  <title>技术支持 · HomeFlow</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header><div class="wrap topbar">
+    <a class="brand" href="/">Home<span>Flow</span> 智能家居</a>
+    <nav aria-label="主导航"><a href="/privacy.html">隐私政策</a><a href="/support.html" aria-current="page">技术支持</a></nav>
+  </div></header>
+  <main class="wrap">
+    <p class="eyebrow">HOMEFLOW · SUPPORT</p>
+    <h1>技术支持</h1>
+    <p class="lead">HomeFlow 是用于查看与控制智能家居设备的 iOS 客户端。真实设备的可用功能取决于你连接的平台和设备支持。</p>
+    <article class="panel">
+      <h2>连接 IoT 平台</h2>
+      <p>在 App 底部打开“我” → “平台设置”，检查当前通信模式和服务器地址。REST+WebSocket 与 MQTT 模式需要可访问的服务端；如使用局域网地址，请确认 iPhone 与服务端连接到同一网络，并已允许 HomeFlow 访问本地网络。</p>
+      <h2>先体验本地仿真</h2>
+      <p>在“平台设置”的“通信协议模式”中选择 Mock。仿真模式会显示内置样例设备、场景和自动化，方便浏览界面；它不会控制真实设备。</p>
+      <h2>登录和连接故障</h2>
+      <ul>
+        <li>确认 REST API、WebSocket 或 MQTT 地址和端口与服务端设置一致。</li>
+        <li>如果平台需要登录，在 App 的平台设置中打开登录并检查账号、密码和项目权限。</li>
+        <li>如果连接中断，先确认 iPhone 网络、服务端状态和本地网络权限，再尝试重新连接。</li>
+        <li>不要通过邮件发送密码、JWT 令牌或完整的家庭设备清单。</li>
+      </ul>
+      <h2>联系支持</h2>
+      <p>请描述 iOS 版本、HomeFlow 版本、所用通信模式，以及不含密码和令牌的错误提示。请勿附上家庭住址、门锁密码或其他敏感信息。</p>
+      <p><a class="contact" href="mailto:ifoxchen@139.com?subject=HomeFlow%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">联系 HomeFlow 支持</a></p>
+      <p class="meta">支持邮箱：ifoxchen@139.com</p>
+    </article>
+    <p class="meta" style="margin-top:20px">隐私问题请阅读<a href="/privacy.html">隐私政策</a>或发送邮件联系支持。</p>
+  </main>
+  <footer><div class="wrap foot"><span>HomeFlow 智能家居</span><span><a href="/">首页</a> · <a href="/privacy.html">隐私政策</a></span></div></footer>
+</body>
+</html>
